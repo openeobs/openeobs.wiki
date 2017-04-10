@@ -8,7 +8,7 @@ If you click the down arrow at the right hand side of the search box, a new area
 
 You can group the search results by certain parameters, in this case, selecting *Parent Location* will group the search results by ward.
 
-![](images/overdue_tasks_group_by_parent_location.JPG)
+![](images/overdue_tasks_grouped_by_parent_location.JPG)
 
 The groups are collapsible, you can click on the group headers to hide groups you are not currently interested in.
 
