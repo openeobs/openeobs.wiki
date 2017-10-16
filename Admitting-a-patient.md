@@ -4,7 +4,7 @@ If the client does have LiveObs integrated with their PAS then patients will be 
 
 This guide covers admitting a patient using the Create Patient Visit wizard found under Visit Management in the desktop.
 
-# Admitting a patient using the Create Patient Visit wizard (Shift Coordinator only)
+# Admitting a patient using the _Create Patient Visit_ wizard (Shift Coordinator only)
 1. Log in to the desktop application
 2. Under the Visit Management heading click the Create Patient Visit menu item
 3. You should now see a blank form with inputs for patient, admission location and admission date
@@ -15,7 +15,7 @@ This guide covers admitting a patient using the Create Patient Visit wizard foun
 8. Press the Save button to admit the patient to the ward, on admitting the patient you'll be shown the visit record
 9. While viewing the visit record you can cancel the visit you just created, transfer the patient to another ward or discharge them from the hospital
 
-# Admitting a patient via Patient Visits list (System Administrator only)
+# Admitting a patient via _Patient Visits_ list (System Administrator only)
 1. Log in to the desktop application
 2. Under the Data Management heading click the Patient Visits menu item
 3. You should now see a list of patient visits in the system
