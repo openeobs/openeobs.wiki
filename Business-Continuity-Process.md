@@ -12,7 +12,7 @@ Another cron job runs the `bcp_rsync` bash script which then takes the files in 
 ### Check backup module is installed
 1. Log in to Open-eObs as a System Admin.
 1. In Settings -> Local Modules find nh_eobs_backup and install this module.
-1. In Settings -> General Settings there will now be an input with a label of 'wards to backup'. This is a tag box so search for the wards you want backed up, add them and press save.
+1. In Settings -> General Settings there will now be an input with a label of _Locations to print backup observation reports for_. This is a tag box so search for the wards you want backed up, add them and press save.
 
 ### Ensure the BCP output directory is created
 When the server is provisioned the `/bcp/out` directory should be created, if this isn't created then the script will error saying directory not found. If the directory does not exist you can create it.
