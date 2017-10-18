@@ -14,3 +14,4 @@
   * [[Assigning LiveObs roles to users]]
 * [[Query the database]]
 * [[Reading the logs]]
+* [[Using Odoo's database manager]]
