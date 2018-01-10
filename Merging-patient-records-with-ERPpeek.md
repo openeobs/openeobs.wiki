@@ -29,5 +29,5 @@ However if the _source patient_ has some identifiers that you want to use in the
 set those after changing the _source patient_ ones. In the following example we would like to use the _source patient_'s hospital number for the _destination patient_ but 
 we are happy with the NHS number the _destination patient_ already has.
     1. `source_patient_hospital_number = source_patient.other_identifier`
-    1. `source_patient.other_identifier = 'DO_NOT_USE`
+    1. `source_patient.other_identifier = 'DO_NOT_USE'`
     1. `destination_patient.other_identifier = source_patient_hospital_number`
